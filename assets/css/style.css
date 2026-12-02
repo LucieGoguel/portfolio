@@ -695,3 +695,6 @@ body.lb-open { overflow: hidden; }
 .kit-icchip { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; border-radius: 99px; background: #f1e6e3; color: #1b4b41; font-weight: 500; font-size: 17px; }
 .kit-icchip--ck { width: 46px; padding: 0; justify-content: center; background: #eef6f3; }
 @media (max-width: 750px) { .kit-icchip { height: 40px; padding: 0 14px; font-size: 15px; } .kit-icchip--ck { width: 40px; } }
+.kit-ics { display: flex; gap: 28px; align-items: center; }
+.kit-ic svg { width: 40px; height: 40px; display: block; }
+@media (max-width: 750px) { .kit-ics { gap: 22px; } .kit-ic svg { width: 32px; height: 32px; } }
