@@ -12,7 +12,7 @@
   <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700;800&family=Geist+Mono:wght@400;600;700;800&family=Varela+Round&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700;800&family=Geist+Mono:wght@400;600;700;800&family=Afacad:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
@@ -259,25 +259,43 @@
       <div class="st-wrap">
         <div class="st-h2" style="--bar:225px"><small>05 · Kit UI</small><h2 id="t-kit">Le kit UI du site : les bases graphiques</h2></div>
         <p class="st-lead">Ce kit UI rassemble les couleurs, la typographie, les boutons et les icônes du site. Il garantit un rendu cohérent sur toutes les pages et facilite les évolutions futures.</p>
-        <div class="st-kit">
-          <div class="st-card">
+        <div class="kit">
+          <div class="kit__card kit__card--wide">
             <p class="st-h3">Couleurs</p>
-            <ul class="st-swatches">
-              <li><i style="background:#c75000"></i>#C75000</li>
-              <li><i style="background:#e75e02"></i>#E75E02</li>
-              <li><i style="background:#e8c3b4"></i>#E8C3B4</li>
-              <li><i style="background:#eddfdc"></i>#EDDFDC</li>
-              <li><i style="background:#399783"></i>#399783</li>
+            <ul class="kit-sw"><li><i style="background:#1b4b41"></i><b>Vert sapin</b><span>#1B4B41</span><small>Titres, bandeaux, pied de page</small></li><li><i style="background:#399783"></i><b>Vert d’eau</b><span>#399783</span><small>Bandeau de réservation</small></li><li><i style="background:#2f7f6c"></i><b>Vert surtitre</b><span>#2F7F6C</span><small>Surtitres, infos clés</small></li><li><i style="background:#eef6f3"></i><b>Menthe</b><span>#EEF6F3</span><small>Fonds de section</small></li><li><i style="background:#c75000"></i><b>Orange</b><span>#C75000</span><small>Bouton principal, liens</small></li><li><i style="background:#9a3e00"></i><b>Orange foncé</b><span>#9A3E00</span><small>Survol des boutons</small></li><li><i style="background:#f1e6e3"></i><b>Rose poudré</b><span>#F1E6E3</span><small>Pastilles, tableaux</small></li><li><i style="background:#fbf8f5"></i><b>Crème</b><span>#FBF8F5</span><small>Fond des pages</small></li></ul>
+            <p class="kit-note">Le vert et l’orange portent l’identité du camping ; l’orange est réservé aux actions (réserver, en savoir plus) pour guider l’œil.</p>
+          </div>
+          <div class="kit__card">
+            <p class="st-h3">Typographie</p>
+            <p class="kit-font">Afacad</p>
+            <p class="kit-note" style="margin-top:0">Une sans-serif douce et lisible, utilisée pour tout le site.</p>
+            <ul class="kit-type">
+              <li><span>H1 · 54 px</span><b style="font-size:38px;font-weight:400">Un camping nature</b></li>
+              <li><span>H2 · 40 px</span><b style="font-size:30px;font-weight:500">Hébergements</b></li>
+              <li><span>H3 · 26 px</span><b style="font-size:22px;font-weight:500">Mobil-home 4 personnes</b></li>
+              <li><span>Surtitre · 13 px</span><b style="font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#2f7f6c">Votre séjour</b></li>
+              <li><span>Texte · 17 px</span><b style="font-size:17px;font-weight:400">Profitez librement de la piscine chauffée.</b></li>
             </ul>
           </div>
-          <div class="st-card">
-            <p class="st-h3">Typographie &amp; boutons</p>
-            <p style="font-family:'Varela Round',sans-serif;font-size:30px;line-height:1.2">Varela Round</p>
-            <p style="font-size:15px;color:#555">Titres : H1 33 px · H2 22 px · H3 18 px</p>
-            <p><span class="st-btn-demo" style="background:#c75000">Réservez en ligne</span><span class="st-btn-demo" style="background:#e75e02">Survol</span></p>
+          <div class="kit__card">
+            <p class="st-h3">Boutons &amp; éléments</p>
+            <div class="kit-row"><span class="kit-btn">Réservez en ligne</span><span class="kit-btn kit-btn--hover">Survol</span></div>
+            <div class="kit-row"><span class="kit-btn kit-btn--line">Voir l’hébergement</span></div>
+            <div class="kit-row kit-row--green"><span class="kit-btn kit-btn--white">Réservez en ligne</span><span class="kit-btn kit-btn--ghost">Tarifs</span></div>
+            <div class="kit-row"><span class="kit-link">Voir toutes les activités →</span></div>
+            <div class="kit-row"><span class="kit-chip">30 m²</span><span class="kit-chip">4 personnes</span><span class="kit-chip">Chiens acceptés</span></div>
+            <div class="kit-row"><span class="kit-ok"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2f7f6c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Activités gratuites pour la clientèle du camping</span></div>
           </div>
-          <div class="st-card"><p class="st-h3">Logo</p><img src="../../assets/img/camping/logo.webp" alt="Logo Les Petites Minaudières : trois tipis vert, rose poudré et sable, et la mention Camping 3 étoiles proche Futuroscope" width="1400" height="195" loading="lazy" style="width:100%;max-width:450px;height:auto;margin-top:8px"></div>
-          <div class="st-card"><p class="st-h3">Icônes</p><img src="../../assets/img/camping/icones.webp" alt="Extrait du jeu d’icônes : en vert sapin, tipi, pêche, poisson, piscine, animaux acceptés, snack, petit-déjeuner, hébergement et soleil ; en rose, validation, adresse, téléphone, email, plan, infos, calendrier, Facebook et Instagram" width="1550" height="260" loading="lazy" style="width:100%;height:auto;margin-top:8px"></div>
+          <div class="kit__card">
+            <p class="st-h3">Composant : carte hébergement</p>
+            <div class="kit-hcard"><img src="../../assets/img/camping/kit-mh4.webp" alt="" width="800" height="600" loading="lazy"><div><b>Mobil-home 4 personnes</b><span class="kit-meta">2 chambres&nbsp; • &nbsp;terrasse privée</span><p>Tout équipé pour un séjour confortable et agréable, en famille ou entre amis.</p><span class="kit-btn kit-btn--line kit-btn--block">Voir l’hébergement</span></div></div>
+          </div>
+          <div class="kit__card">
+            <p class="st-h3">Logo</p>
+            <img src="../../assets/img/camping/logo.webp" alt="Logo Les Petites Minaudières : trois tipis vert, rose poudré et sable, et la mention Camping 3 étoiles proche Futuroscope" width="1400" height="195" loading="lazy" style="width:100%;max-width:420px;height:auto;margin:6px 0 22px">
+            <p class="st-h3">Icônes</p>
+            <img src="../../assets/img/camping/icones.webp" alt="Extrait du jeu d’icônes : en vert sapin, tipi, pêche, poisson, piscine, animaux acceptés, snack, petit-déjeuner, hébergement et soleil ; en rose, validation, adresse, téléphone, email, plan, infos, calendrier, Facebook et Instagram" width="1550" height="260" loading="lazy" style="width:100%;height:auto">
+          </div>
         </div>
       </div>
     </section>
