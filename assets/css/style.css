@@ -688,3 +688,10 @@ body.lb-open { overflow: hidden; }
 .kit__card--wide .kit-bp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .kit__card--wide .kit-bp li { flex-direction: column; gap: 4px; border-top: 3px solid #e6e6e6; }
 @media (max-width: 750px) { .kit__card--wide .kit-bp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kit-logo { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.kit-logo > img { flex: 1 1 320px; }
+.kit-picto { flex: 0 1 auto; }
+.kit-picto__t { font-size: 13px; color: #6b6b6b; margin-bottom: 10px; }
+.kit-icchip { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; border-radius: 99px; background: #f1e6e3; color: #1b4b41; font-weight: 500; font-size: 17px; }
+.kit-icchip--ck { width: 46px; padding: 0; justify-content: center; background: #eef6f3; }
+@media (max-width: 750px) { .kit-icchip { height: 40px; padding: 0 14px; font-size: 15px; } .kit-icchip--ck { width: 40px; } }
