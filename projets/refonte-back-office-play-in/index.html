@@ -173,26 +173,27 @@
       <div class="st-wrap">
         <div class="st-h2" style="--bar:150px"><small>04 · Kit UI</small><h2 id="t-kit">Le kit UI du back-office</h2></div>
         <p class="st-lead">Ce kit UI rassemble les couleurs, la typographie, les boutons et les points de rupture.<br>Il garantit une interface cohérente sur toutes les pages, et la rend facile à faire évoluer pour les franchises.</p>
-        <div class="st-kit">
-          <div class="st-card">
+        <div class="kit kit--bo">
+          <div class="kit__card kit__card--wide">
             <p class="st-h3">Couleurs</p>
-            <ul class="st-swatches">
-              <li><i style="background:#34274e"></i>Mystery Blue #34274E</li>
-              <li><i style="background:#73668b"></i>#73668B</li>
-              <li><i style="background:#cdc8d7"></i>#CDC8D7</li>
-              <li><i style="background:#c9c9c9"></i>Grey #C9C9C9</li>
-              <li><i style="background:#ececec"></i>#ECECEC</li>
-            </ul>
+            <ul class="kit-sw kit-sw--5"><li><i style="background:#34274e"></i><b>Mystery Blue</b><span>#34274E</span><small>Couleur principale : statut, boutons</small></li><li><i style="background:#73668b"></i><b>Violet</b><span>#73668B</span><small>Bouton secondaire</small></li><li><i style="background:#cdc8d7"></i><b>Lavande</b><span>#CDC8D7</span><small>Zones d’ajout, onglets</small></li><li><i style="background:#c9c9c9"></i><b>Gris</b><span>#C9C9C9</span><small>Bordures, séparateurs</small></li><li><i style="background:#ececec"></i><b>Gris clair</b><span>#ECECEC</span><small>Fond de l’interface</small></li></ul>
+            <p class="kit-note">Une palette sobre, reprise de Play-in : le bleu nuit signale l’étape en cours et les actions, les gris laissent la place aux données.</p>
           </div>
-          <div class="st-card">
-            <p class="st-h3">Typographie &amp; boutons</p>
-            <p style="font-family:'Roboto',sans-serif;font-size:30px;line-height:1.2;font-weight:600">Roboto</p>
-            <p style="font-size:15px;color:#555">Light · Regular · Semi-bold</p>
-            <p><span class="st-btn-demo" style="background:#34274e;border-radius:99px">Bouton principal</span><span class="st-btn-demo" style="background:#cdc8d7;color:#34274e;border-radius:99px">Secondaire</span></p>
+          <div class="kit__card">
+            <p class="st-h3">Typographie</p>
+            <p class="kit-font">Roboto</p>
+            <p class="kit-note" style="margin-top:0">Une sans-serif neutre, pensée pour les écrans chargés en données.</p>
+            <ul class="kit-type"><li><span>Light</span><b style="font-weight:300;font-size:24px">Prénom Nom</b></li><li><span>Regular</span><b style="font-weight:400;font-size:18px">Adresse de livraison</b></li><li><span>Semi-bold</span><b style="font-weight:600;font-size:28px">Commande & facture</b></li></ul>
           </div>
-          <div class="st-card">
+          <div class="kit__card">
+            <p class="st-h3">Boutons &amp; éléments</p>
+            <div class="kit-row"><span class="kit-pill" style="background:#34274e">Bouton principal</span><span class="kit-pill" style="background:#cdc8d7;color:#34274e">Secondaire</span></div>
+            <div class="kit-row"><span class="kit-pill" style="background:#fff;color:#2a2a2a;box-shadow:0 2px 6px rgba(0,0,0,.2)">Ajouter un commentaire</span></div>
+            <div class="kit-steps"><span class="on"><b>1</b>Validée</span><span><b>2</b>Payée</span><span><b>3</b>En préparation</span></div>
+          </div>
+          <div class="kit__card kit__card--wide">
             <p class="st-h3">Points de rupture</p>
-            <ul class="st-list"><li>Desktop : 1920 × 1280 px</li><li>Laptop : 1279 × 1024 px</li><li>Tablette : 1023 × 751 px</li><li>Mobile : 750 × 320 px</li></ul>
+            <ul class="kit-bp"><li><b>Desktop</b><span>1920 × 1280 px</span></li><li><b>Laptop</b><span>1279 × 1024 px</span></li><li><b>Tablette</b><span>1023 × 751 px</span></li><li><b>Mobile</b><span>750 × 320 px</span></li></ul>
           </div>
         </div>
       </div>

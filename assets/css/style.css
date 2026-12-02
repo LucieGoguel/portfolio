@@ -667,3 +667,24 @@ body.lb-open { overflow: hidden; }
 .kit-hcard p { font-size: 15px; line-height: 1.45; color: #3c3c3c; max-width: none; }
 @media (max-width: 1023px) { .kit-sw { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 750px) { .kit { grid-template-columns: 1fr; } .kit-sw { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kit__card { padding: 22px; } .kit-font { font-size: 44px; } .kit-type span { flex-basis: 90px; } }
+.kit-sw--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.kit--pi .kit__card { font-family: 'Montserrat', sans-serif; }
+.kit--pi .kit-sw b, .kit--pi .kit-type b, .kit--pi .kit-font { color: #291e3e; }
+.kit--bo .kit__card { font-family: 'Roboto', sans-serif; }
+.kit--bo .kit-sw b, .kit--bo .kit-type b, .kit--bo .kit-font { color: #34274e; }
+.kit--pi .kit-font, .kit--bo .kit-font { font-size: 46px; font-weight: 600; }
+.kit-pill { display: inline-flex; align-items: center; height: 40px; padding: 0 22px; border-radius: 99px; color: #fff; font-size: 15px; }
+.kit-search { display: block; width: 100%; max-width: 340px; padding: 11px 14px; border: 1px solid #988fab; border-bottom: 3px solid #291e3e; color: #777; font-size: 14px; }
+.kit-steps { display: flex; gap: 4px; }
+.kit-steps span { flex: 1; display: flex; align-items: center; gap: 8px; padding: 12px; background: #fff; border: 1px solid #c9c9c9; color: #9a9a9a; font-size: 13px; text-transform: uppercase; }
+.kit-steps b { font-size: 22px; font-weight: 400; color: #2a2a2a; }
+.kit-steps .on { background: #34274e; border-color: #34274e; color: #fff; }
+.kit-steps .on b { color: #fff; }
+.kit-bp { list-style: none; margin: 0; padding: 0; }
+.kit-bp li { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid #e6e6e6; font-size: 16px; }
+.kit-bp span { font-family: var(--mono); font-size: 14px; color: #555; }
+@media (max-width: 1023px) { .kit-sw--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 750px) { .kit-sw--5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kit-steps span { padding: 8px; font-size: 11px; } }
+.kit__card--wide .kit-bp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.kit__card--wide .kit-bp li { flex-direction: column; gap: 4px; border-top: 3px solid #e6e6e6; }
+@media (max-width: 750px) { .kit__card--wide .kit-bp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
